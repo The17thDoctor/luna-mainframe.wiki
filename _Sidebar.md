@@ -2,8 +2,10 @@
 
 * ### [Commands](https://github.com/The17thDoctor/luna-mainframe/wiki/Commands)
 
-* ### [Commands](https://github.com/The17thDoctor/luna-mainframe/wiki/Features)
+* ### [Features](https://github.com/The17thDoctor/luna-mainframe/wiki/Features)
 
-* ### [Commands](https://github.com/The17thDoctor/luna-mainframe/wiki/Developpers)
+* ### [Developpers](https://github.com/The17thDoctor/luna-mainframe/wiki/Developpers)
+    + #### [Modules](https://github.com/The17thDoctor/luna-mainframe/wiki/Modules)
+    + #### [Chat Formatting](https://github.com/The17thDoctor/luna-mainframe/wiki/Chat-Formatting)
 
 * ### [Miscellaneous](https://github.com/The17thDoctor/luna-mainframe/wiki/Miscellaneous)
