@@ -44,7 +44,7 @@ This formatting code takes in any number and outputs a formatted number.<br />
 Takes in any string and outputs that same string.<br />
 \<c> is the color parameter, if provided it will turn that whole string into the given color.
 
-#### Examples :
+**Examples :**
 | Formatting Code       | Input Data        | Output Text       | Comment                                             |
 |-----------------------|-------------------|-------------------|-----------------------------------------------------|
 | {s}                   | My awesome Text ! | My awesome Text ! |                                                     |
@@ -81,7 +81,7 @@ Takes in any vector and outputs a color coded vector.<br />
 Takes in either colornames or an RGB code or a color from the arguments and sets the next text to display in that color.<br />
 Currently available color codes are : **red, blue, green, orange, yellow, purple, gray, white, black, darkgray, darkred, prefix**
 
-#### Examples : 
+**Examples :**
 | Formatting Code     | Input Data | Output Text | Comment                                            |
 |---------------------|------------|-------------|----------------------------------------------------|
 | {red}               | Any Text   | Any Text    | Same text but in red                               |
@@ -91,7 +91,7 @@ Currently available color codes are : **red, blue, green, orange, yellow, purple
 ### Entities {e} ; {E} ; {en}
 Takes in any entity and outputs a string representing that entity.
 
-#### Examples : 
+**Examples :**
 | Formatting Code | Input Data | Output Text | Comment                                                                            |
 |-----------------|------------|-------------|------------------------------------------------------------------------------------|
 | {e}             | Any Entity | [ID] class  |                                                                                    |
@@ -101,7 +101,7 @@ Takes in any entity and outputs a string representing that entity.
 ### Players {p} ; {P}
 Takes in any player and outputs their playername
 
-#### Examples : 
+**Examples :**
 | Formatting Code | Input Data        | Output Text       | Comment                                            |
 |-----------------|-------------------|-------------------|----------------------------------------------------|
 | {e}             | Any Player Entity | The Player's Name | Remains the color of the text before it            |
