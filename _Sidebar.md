@@ -1,1 +1,1 @@
-**
+# https://github.com/The17thDoctor/luna-mainframe/wiki
