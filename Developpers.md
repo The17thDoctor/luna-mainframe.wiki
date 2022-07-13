@@ -24,7 +24,7 @@ This formatting code takes in any number and outputs a formatted number.<br />
 \<r> is the rounding parameter, the formatting function will keep r decimals.<br />
 \<f> is the format parameter, it tells how the number should be formatted specifically.
 
-#### Examples :
+**Examples :**
 | Formatting Code | Input Data | Output Text           | Comment                                      |
 |-----------------|------------|-----------------------|----------------------------------------------|
 | {d}             | 5.67212    | 5.67212               |                                              |
@@ -57,7 +57,7 @@ Takes in any string and outputs that same string.<br />
 Takes in any angle and outputs a color coded angle.<br />
 \<r> is the rounding parameter, similar to {d}'s rounding.
 
-#### Examples :
+**Examples :**
 | Formatting Code | Input Data                | Output Text                |
 |-----------------|---------------------------|----------------------------|
 | {a}             | Angle(3.5892, 5.325, 1.2) | Angle(3.5892, 5.325, 1.2)  |
@@ -69,7 +69,7 @@ Takes in any angle and outputs a color coded angle.<br />
 Takes in any vector and outputs a color coded vector.<br />
 \<r> is the rounding parameter, similar to {d}'s rounding.
 
-#### Examples :
+**Examples :**
 | Formatting Code | Input Data                 | Output Text                 |
 |-----------------|----------------------------|-----------------------------|
 | {v}             | Vector(3.5892, 5.325, 1.2) | Vector(3.5892, 5.325, 1.2)  |
