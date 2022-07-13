@@ -17,10 +17,12 @@ The operating order will be s -> d -> v where an entire block will be recursivel
 
 All currently existing formatting codes are listed here with examples on their function : 
 
-### The number formatting code {d <n> <f>} : 
-This formatting code takes in any number and outputs a formatted number.
-<n> Is the rounding parameter, the formatting function will keep n decimals.
-<f> Is the format parameter, it tells how the number should be formatted specifically.
+***
+
+### Numbers {d \<r> \<f>}
+This formatting code takes in any number and outputs a formatted number.<br />
+\<r> is the rounding parameter, the formatting function will keep r decimals.<br />
+\<f> is the format parameter, it tells how the number should be formatted specifically.
 
 #### Examples :
 | Formatting Code | Input Data | Output Text           | Comment                                      |
@@ -36,3 +38,71 @@ This formatting code takes in any number and outputs a formatted number.
 | {d t}           | 3031       | 50m31s                | Converts to short time notation              |
 | {d T}           | 3031       | 50 minutes 31 seconds | Converts to long time notation               |
 | {d -1 t}        | 3031       | 50m30s                | Rounds up                                    |
+
+
+### Strings {s \<c>}
+Takes in any string and outputs that same string.<br />
+\<c> is the color parameter, if provided it will turn that whole string into the given color.
+
+#### Examples :
+| Formatting Code       | Input Data        | Output Text       | Comment                                             |
+|-----------------------|-------------------|-------------------|-----------------------------------------------------|
+| {s}                   | My awesome Text ! | My awesome Text ! |                                                     |
+| {s red}               | My awesome Text ! | My awesome Text ! | Every colors described above are valid              |
+| {s color}             | My awesome Text ! | My awesome Text ! | Takes in a color as argument                        |
+| {s color 100 255 100} | My awesome Text ! | My awesome Text ! | The color is directly input in the string to format |
+
+
+### Angles {a \<r>}
+Takes in any angle and outputs a color coded angle.<br />
+\<r> is the rounding parameter, similar to {d}'s rounding.
+
+#### Examples :
+| Formatting Code | Input Data                | Output Text                |
+|-----------------|---------------------------|----------------------------|
+| {a}             | Angle(3.5892, 5.325, 1.2) | Angle(3.5892, 5.325, 1.2)  |
+| {a 3}           | Angle(3.5892, 5.325, 1.2) | Angle(3.598, 5.325, 1.2)   |
+| {a 03}          | Angle(3.5982, 5.325, 1.2) | Angle(3.598, 5.325, 1.200) |
+
+
+### Vectors {v \<r>}
+Takes in any vector and outputs a color coded vector.<br />
+\<r> is the rounding parameter, similar to {d}'s rounding.
+
+#### Examples :
+| Formatting Code | Input Data                 | Output Text                 |
+|-----------------|----------------------------|-----------------------------|
+| {v}             | Vector(3.5892, 5.325, 1.2) | Vector(3.5892, 5.325, 1.2)  |
+| {v 3}           | Vector(3.5892, 5.325, 1.2) | Vector(3.598, 5.325, 1.2)   |
+| {v 03}          | Vector(3.5982, 5.325, 1.2) | Vector(3.598, 5.325, 1.200) |
+
+
+### Colors {color}
+Takes in either colornames or an RGB code or a color from the arguments and sets the next text to display in that color.<br />
+Currently available color codes are : **red, blue, green, orange, yellow, purple, gray, white, black, darkgray, darkred, prefix**
+
+#### Examples : 
+| Formatting Code     | Input Data | Output Text | Comment                                            |
+|---------------------|------------|-------------|----------------------------------------------------|
+| {red}               | Any Text   | Any Text    | Same text but in red                               |
+| {color}             | Any Text   | Any Text    | Takes the color from the function arguments        |
+| {color 100 200 100} | Any Text   | Any Text    | Takes the color directly from the string to format |
+
+### Entities {e} ; {E} ; {en}
+Takes in any entity and outputs a string representing that entity.
+
+#### Examples : 
+| Formatting Code | Input Data | Output Text | Comment                                                                            |
+|-----------------|------------|-------------|------------------------------------------------------------------------------------|
+| {e}             | Any Entity | [ID] class  |                                                                                    |
+| {E}             | Any Entity | class       |                                                                                    |
+| {en}            | Any Entity | Pretty Name | Not all entities have a pretty name set, if none is found, class name will be used |
+
+### Players {p} ; {P}
+Takes in any player and outputs their playername
+
+#### Examples : 
+| Formatting Code | Input Data        | Output Text       | Comment                                            |
+|-----------------|-------------------|-------------------|----------------------------------------------------|
+| {e}             | Any Player Entity | The Player's Name | Remains the color of the text before it            |
+| {P}             | Any Player Entity | The Player's Name | The name is color coded to the person's rank color |
