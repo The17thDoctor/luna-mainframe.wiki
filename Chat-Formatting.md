@@ -1,4 +1,4 @@
-Luna's libraries includes functions for formatting text with color or formatting data such as numbers, vectors, angles and even entities.
+Luna's libraries include functions for formatting text with color or formatting data such as numbers, vectors, angles and even entities.
 All this formatting is perfomed by the mfchat.parseMessage() function.
 
 The function takes as argument the message to format then the potential variables to integrate into the text. The order of the variables given must match the order of the formatting codes given.
