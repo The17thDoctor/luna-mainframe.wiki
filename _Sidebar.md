@@ -6,7 +6,7 @@
 
 * **[Developpers](https://github.com/The17thDoctor/luna-mainframe/wiki/Developpers)**
     + [Documentation](https://github.com/The17thDoctor/luna-mainframe/wiki/Documentation)
-        - [mainframe](https://github.com/The17thDoctor/luna-mainframe/wiki/Documentation/mainframe)
+        - [mainframe](https://github.com/The17thDoctor/luna-mainframe/wiki/doc-mainframe)
     + [Modules](https://github.com/The17thDoctor/luna-mainframe/wiki/Modules)
     + [Chat Formatting](https://github.com/The17thDoctor/luna-mainframe/wiki/Chat-Formatting)
     + [Bootstrapper](https://github.com/The17thDoctor/luna-mainframe/wiki/Bootstrapper)
