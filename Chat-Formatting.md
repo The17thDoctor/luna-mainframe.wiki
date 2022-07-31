@@ -100,5 +100,5 @@ Takes in any player and outputs their playername
 **Examples :**
 | Formatting Code | Input Data        | Output Text       | Comment                                            |
 |-----------------|-------------------|-------------------|----------------------------------------------------|
-| {e}             | Any Player Entity | The Player's Name | Remains the color of the text before it            |
+| {p}             | Any Player Entity | The Player's Name | Remains the color of the text before it            |
 | {P}             | Any Player Entity | The Player's Name | The name is color coded to the person's rank color |
