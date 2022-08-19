@@ -26,14 +26,14 @@ This formatting code takes in any number and outputs a formatted number.<br />
 | {d}             | 5.67212    | 5.67212               |                                              |
 | {d 2}           | 5.67512    | 5.68                  |                                              |
 | {d 02}          | 5          | 5.00                  | Adds trailing zeros                          |
-| {d s}           | 1000000    | 1 000 000             | Splits the number for a more readable output |
-| {d s}           | 1525.15    | 1 525.15              |                                              |
-| {d p}           | 0.51152    | 51.152%               | Converts to percents                         |
-| {d 2 p}         | 0.51152    | 51.15%                |                                              |
-| {d 02 p}        | 0.51       | 51.00%                |                                              |
-| {d t}           | 3031       | 50m31s                | Converts to short time notation              |
-| {d T}           | 3031       | 50 minutes 31 seconds | Converts to long time notation               |
-| {d -1 t}        | 3031       | 50m30s                | Rounds up                                    |
+| {ds}            | 1000000    | 1 000 000             | Splits the number for a more readable output |
+| {ds}            | 1525.15    | 1 525.15              |                                              |
+| {dp}            | 0.51152    | 51.152%               | Converts to percents                         |
+| {dp 2}          | 0.51152    | 51.15%                |                                              |
+| {dp 02}         | 0.51       | 51.00%                |                                              |
+| {dt}            | 3031       | 50m31s                | Converts to short time notation              |
+| {dT}            | 3031       | 50 minutes 31 seconds | Converts to long time notation               |
+| {dt -1 }        | 3031       | 50m30s                | Rounds up                                    |
 
 
 ### Strings {s \<c>}
