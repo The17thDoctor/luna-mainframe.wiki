@@ -33,7 +33,7 @@ This formatting code takes in any number and outputs a formatted number.<br />
 | {dp 02}         | 0.51       | 51.00%                |                                              |
 | {dt}            | 3031       | 50m31s                | Converts to short time notation              |
 | {dT}            | 3031       | 50 minutes 31 seconds | Converts to long time notation               |
-| {dt -1 }        | 3031       | 50m30s                | Rounds up                                    |
+| {dt -1}         | 3031       | 50m30s                | Rounds up                                    |
 
 
 ### Strings {s \<c>}
@@ -102,3 +102,4 @@ Takes in any player and outputs their playername
 |-----------------|-------------------|-------------------|----------------------------------------------------|
 | {p}             | Any Player Entity | The Player's Name | Remains the color of the text before it            |
 | {P}             | Any Player Entity | The Player's Name | The name is color coded to the person's rank color |
+| {P Some Text}   | Any Player Entity | Some Text         | The text is color coded to the person's rank color |
